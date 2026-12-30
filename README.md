@@ -27,6 +27,6 @@ Workbench
 | **AI Experiments** | Exploring practical applications of LLMs, AI-powered analysis and intelligent automation. |
 
 
-Connect
+Connect: www.linkedin.com/in/lavan-kumar-a226162b2
 
 Build. Learn. Automate. Repeat.
